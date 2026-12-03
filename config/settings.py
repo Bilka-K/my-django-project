@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-_uxaj_$uq#pmt+s8*mvnei1gpzvtja2&qd$719o7)j6(gioy5a
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['Samsa04.pythonanywhere.com']
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'Samsa04.pythonanywhere.com', 'samsa04.pythonanywhere.com']
 
 
 # Application definition
@@ -127,3 +127,7 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+LOGIN_REDIRECT_URL = '/'
+LOGOUT_REDIRECT_URL = '/'
